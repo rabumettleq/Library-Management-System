@@ -1,0 +1,10 @@
+.mainFxmlClass {
+
+}
+.selectedLabel{
+    -fx-border-width: 5;
+    /*-fx-border-color:#0bebc6;*/
+    -fx-border-color: #f5dd55;
+    -fx-text-fill: white;
+    -fx-font-weight: bolder;
+}

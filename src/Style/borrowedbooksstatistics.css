@@ -1,0 +1,19 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+.Pending_BorrowBookStatus{
+    -fx-background-color: #00b3be;
+    -fx-text-fill: white;
+    -fx-padding: 7px;
+    -fx-font-size: 14px;
+}
+.Approved_BorrowBookStatus{
+    -fx-background-color: #007f0b;
+    -fx-text-fill: white;
+    -fx-padding: 7px;
+    -fx-font-size: 13px;
+}

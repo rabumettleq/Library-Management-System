@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="535.0" prefWidth="410.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.LoginController">
+    <stylesheets>
+        <URL value="@/Style/login.css" />
+    </stylesheets>
+   <children>
+      <AnchorPane layoutX="85.0" layoutY="-14.0" prefHeight="493.0" prefWidth="360.0" style="-fx-background-color: #00725f;" AnchorPane.bottomAnchor="4.0" AnchorPane.leftAnchor="4.0" AnchorPane.rightAnchor="4.0" AnchorPane.topAnchor="4.0">
+         <children>
+            <Label layoutX="65.0" layoutY="220.0" prefHeight="30.0" prefWidth="150.0" text="User Name: " textFill="#f5dd55">
+               <font>
+                  <Font name="Arial Narrow Bold" size="21.0" />
+               </font>
+            </Label>
+            <Label layoutX="65.0" layoutY="312.0" prefHeight="30.0" prefWidth="150.0" text="Password: " textFill="#f5dd55">
+               <font>
+                  <Font name="Arial Narrow Bold" size="21.0" />
+               </font>
+            </Label>
+            <TextField fx:id="userNameTf" layoutX="65.0" layoutY="250.0" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="40.0" prefWidth="270.0" promptText="Enter UserName">
+               <font>
+                  <Font name="Arial Narrow Bold" size="18.0" />
+               </font>
+            </TextField>
+            <PasswordField fx:id="passwordPf" layoutX="65.0" layoutY="342.0" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="40.0" prefWidth="270.0" promptText="Enter Password">
+               <font>
+                  <Font name="Arial Narrow Bold" size="18.0" />
+               </font>
+            </PasswordField>
+            <ImageView fx:id="LogInImage" fitHeight="148.0" fitWidth="160.0" layoutX="126.0" layoutY="44.0" pickOnBounds="true" preserveRatio="true" />
+            <Label fx:id="UserNameLabelError" alignment="CENTER" layoutX="65.0" layoutY="285.0" prefHeight="30.0" prefWidth="270.0" textAlignment="CENTER" textFill="#bc0000">
+               <font>
+                  <Font name="Arial Narrow Bold" size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="PasswordLabelError" alignment="CENTER" layoutX="66.0" layoutY="377.0" prefHeight="30.0" prefWidth="270.0" textAlignment="CENTER" textFill="#bc0000">
+               <font>
+                  <Font name="Arial Narrow Bold" size="15.0" />
+               </font>
+            </Label>
+            <Button alignment="CENTER" contentDisplay="CENTER" layoutX="95.0" layoutY="427.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#loginBtn" prefHeight="47.0" prefWidth="100.0" style="-fx-border-radius: 5; -fx-background-color: #00725f; -fx-border-color: #f5dd55; -fx-border-width: 5;" text="Login" textAlignment="CENTER" textFill="#f5dd55">
+               <font>
+                  <Font name="Arial Narrow Bold" size="22.0" />
+               </font>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+            </Button>
+            <Button alignment="CENTER" contentDisplay="CENTER" layoutX="215.0" layoutY="427.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#registerBtn" prefHeight="47.0" prefWidth="100.0" style="-fx-border-radius: 5; -fx-background-color: #f5dd55; -fx-border-color: #f5dd55; -fx-border-width: 3;" text="Register" textAlignment="CENTER" textFill="#00725f">
+               <font>
+                  <Font name="Arial Narrow Bold" size="22.0" />
+               </font>
+               <padding>
+                  <Insets bottom="6.0" left="6.0" right="6.0" top="6.0" />
+               </padding>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
